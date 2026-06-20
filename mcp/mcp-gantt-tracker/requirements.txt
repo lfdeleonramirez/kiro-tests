@@ -1,0 +1,4 @@
+mcp
+hypothesis
+pytest
+pytest-asyncio
